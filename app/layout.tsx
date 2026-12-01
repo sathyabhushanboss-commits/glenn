@@ -3,11 +3,8 @@ import { Manrope, Inter } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { ScrollProgress } from "@/components/ScrollProgress";
-import { CustomCursor } from "@/components/CustomCursor";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { MobileBottomCTA } from "@/components/MobileBottomCTA";
-import { LeadPopup } from "@/components/LeadPopup";
 import { site } from "@/lib/site";
 import {
   baseKeywords,
@@ -70,15 +67,11 @@ export default function RootLayout({
             dangerouslySetInnerHTML={{ __html: JSON.stringify(entry) }}
           />
         ))}
-
-        <ScrollProgress />
-        <CustomCursor />
         <Navbar />
         <main>{children}</main>
         <Footer />
         <WhatsAppButton />
         <MobileBottomCTA />
-        <LeadPopup />
       </body>
     </html>
   );

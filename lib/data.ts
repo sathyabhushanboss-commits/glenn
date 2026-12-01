@@ -26,7 +26,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential", "Living Room"],
     location: "Jayanagar, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop",
+      "/images/living-sunlit.webp",
     size: "wide",
     description:
       "A full-home interior for a family of four, built around warm oak tones, quiet storage and a living room designed for slow evenings.",
@@ -37,7 +37,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential", "Kitchen"],
     location: "Indiranagar, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop",
+      "/images/kitchen-white-island.webp",
     size: "portrait",
     description:
       "An L-shaped modular kitchen in matte laminate with a breakfast island, engineered for a family that cooks together.",
@@ -48,7 +48,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential"],
     location: "HSR Layout, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1600&auto=format&fit=crop",
+      "/images/living-neutral.webp",
     size: "landscape",
     description:
       "A 3BHK apartment reworked with an open living-dining flow, custom joinery and a restrained material palette.",
@@ -59,7 +59,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential", "Bedroom"],
     location: "Whitefield, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1615874959474-d609969a20ed?q=80&w=1600&auto=format&fit=crop",
+      "/images/bedroom-chandelier.webp",
     size: "portrait",
     description:
       "A master suite with an upholstered bed-back panel, cove lighting and a walk-in wardrobe finished in walnut veneer.",
@@ -70,7 +70,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential"],
     location: "Sarjapur Road, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+      "/images/living-white-luxe.webp",
     size: "wide",
     description:
       "A four-bedroom villa designed end-to-end, from the entrance foyer to the terrace, in a single cohesive material language.",
@@ -81,7 +81,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential", "Living Room"],
     location: "Koramangala, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1600&auto=format&fit=crop",
+      "/images/living-family.webp",
     size: "landscape",
     description:
       "A generous living and dining layout with custom seating, a feature wall in fluted panelling and layered lighting.",
@@ -92,7 +92,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential"],
     location: "JP Nagar, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1600&auto=format&fit=crop",
+      "/images/dining-open.webp",
     size: "square",
     description:
       "A pared-back 2BHK where every surface, handle and edge is carefully considered, with nothing added just to fill space.",
@@ -103,7 +103,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential"],
     location: "Malleshwaram, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1600166898405-da9535204843?q=80&w=1600&auto=format&fit=crop",
+      "/images/wardrobe-joinery.webp",
     size: "portrait",
     description:
       "A walk-in wardrobe with soft-close shutters, internal lighting and a dedicated vanity nook.",
@@ -114,7 +114,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential", "Living Room"],
     location: "Yelahanka, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=1600&auto=format&fit=crop",
+      "/images/living-teal-wall.webp",
     size: "landscape",
     description:
       "A double-height living room anchored by a full-wall TV unit in fluted wood and stone-effect laminate.",
@@ -125,7 +125,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Office"],
     location: "Electronic City, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1600&auto=format&fit=crop",
+      "/images/home-office-bright.webp",
     size: "wide",
     description:
       "A 12,000 sq. ft. corporate floor combining collaborative zones, quiet cabins and a staff cafeteria.",
@@ -136,7 +136,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential"],
     location: "Hebbal, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=1600&auto=format&fit=crop",
+      "/images/living-open-plan.webp",
     size: "wide",
     description:
       "A duplex interior linking two floors with a shared material language and a statement staircase.",
@@ -147,7 +147,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential", "Bedroom"],
     location: "Bellandur, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1600&auto=format&fit=crop",
+      "/images/bedroom-blue.webp",
     size: "portrait",
     description:
       "A room built to grow with your child, with a study zone, loft storage and a bed with hidden drawers.",
@@ -158,7 +158,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential", "Kitchen"],
     location: "Rajajinagar, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1631679706909-1844bbd07221?q=80&w=1600&auto=format&fit=crop",
+      "/images/kitchen-dark-l-shape.webp",
     size: "landscape",
     description:
       "A parallel kitchen with an island, quartz worktops and integrated appliances finished in a single continuous run.",
@@ -169,7 +169,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: ["Residential"],
     location: "Basavanagudi, Bengaluru",
     image:
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1600&auto=format&fit=crop",
+      "/images/living-arched-windows.webp",
     size: "square",
     description:
       "A full renovation of a 20-year-old apartment: new layout, new services and new interiors at the same address.",
@@ -192,12 +192,11 @@ export type ServiceItem = {
   description: string;
   benefits: string[];
   image: string;
-  /** 10 gallery photos shown under the service on /services. */
+  /** Gallery photos shown under the service on /services. */
   gallery: string[];
 };
 
-const unsplash = (id: string) =>
-  `https://images.unsplash.com/photo-${id}?q=80&w=1600&auto=format&fit=crop`;
+const img = (name: string) => `/images/${name}.webp`;
 
 export const services: ServiceItem[] = [
   {
@@ -211,20 +210,8 @@ export const services: ServiceItem[] = [
       "Consistent material language across rooms",
       "Predictable timelines and costs",
     ],
-    image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop",
-    gallery: [
-      "1600210492486-724fe5c67fb0",
-      "1600210492493-0946911123ea",
-      "1600566753086-00f18fb6b3ea",
-      "1600573472550-8090b5e0745e",
-      "1600607687920-4e2a09cf159d",
-      "1502005229762-cf1b2da7c5d6",
-      "1617806118233-18e1de247200",
-      "1560185007-cde436f6a4d0",
-      "1560448204-e02f11c3d0e2",
-      "1554995207-c18c203602cb",
-    ].map(unsplash),
+    image: img("living-warm-lounge"),
+    gallery: ["living-sunlit", "living-warm-lounge", "living-family", "dining-open", "dining-bay-window", "living-neutral"].map(img),
   },
   {
     slug: "modular-kitchen-living",
@@ -239,20 +226,8 @@ export const services: ServiceItem[] = [
       "Integrated storage",
       "Considered lighting",
     ],
-    image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop",
-    gallery: [
-      "1600585152220-90363fe7e115",
-      "1556912173-3bb406ef7e77",
-      "1565538810643-b5bdb714032a",
-      "1556909212-d5b604d0c90d",
-      "1600489000022-c2086d79f9d4",
-      "1613545325278-f24b0cae1224",
-      "1600210491892-03d54c0aaf87",
-      "1600585154084-4e5fe7c39198",
-      "1618219740975-d40978bb7378",
-      "1618221195710-dd6b41faaea6",
-    ].map(unsplash),
+    image: img("kitchen-white-island"),
+    gallery: ["kitchen-white-island", "kitchen-dark-l-shape", "kitchen-classic-white", "kitchen-modern", "living-dark-feature-wall", "living-boho"].map(img),
   },
   {
     slug: "bedroom-home-office",
@@ -266,20 +241,8 @@ export const services: ServiceItem[] = [
       "Ergonomic study and work desks",
       "Ambient lighting",
     ],
-    image:
-      "https://images.unsplash.com/photo-1615874959474-d609969a20ed?q=80&w=1600&auto=format&fit=crop",
-    gallery: [
-      "1505693416388-ac5ce068fe85",
-      "1617098900591-3f90928e8c54",
-      "1617104678098-de229db51175",
-      "1616594039964-ae9021a400a0",
-      "1631049307264-da0ec9d70304",
-      "1540518614846-7eded433c457",
-      "1618221118493-9cfa1a1c00da",
-      "1586105251261-72a756497a11",
-      "1497366811353-6870744d04b2",
-      "1497215728101-856f4ea42174",
-    ].map(unsplash),
+    image: img("bedroom-cosy"),
+    gallery: ["bedroom-classic", "bedroom-chandelier", "bedroom-dark", "bedroom-grey-headboard", "bedroom-modern", "home-office-bright"].map(img),
   },
   {
     slug: "turnkey-projects",
@@ -288,20 +251,8 @@ export const services: ServiceItem[] = [
     description:
       "We take the whole project off your hands: design, manufacturing, installation and final finishing, delivered ready to live in.",
     benefits: ["Design to handover", "One point of contact", "Ready-to-move-in finish"],
-    image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
-    gallery: [
-      "1613490493576-7fde63acd811",
-      "1613977257363-707ba9348227",
-      "1600585154340-be6161a56a0c",
-      "1600566753376-12c8ab7fb75b",
-      "1600585153490-76fb20a32601",
-      "1600047509807-ba8f99d2cdde",
-      "1600585154526-990dced4db0d",
-      "1600607688969-a5bfcd646154",
-      "1600047509358-9dc75507daeb",
-      "1600566753190-17f0baa2a6c3",
-    ].map(unsplash),
+    image: img("living-white-luxe"),
+    gallery: ["living-white-luxe", "living-open-plan", "living-arched-windows", "living-soft-neutral", "living-teal", "dining-green"].map(img),
   },
 ];
 

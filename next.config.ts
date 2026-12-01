@@ -2,13 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "images.unsplash.com",
-      },
-    ],
-    formats: ["image/avif", "image/webp"],
+    // All photos live in /public/images as high-quality WebP and are served as WebP.
+    formats: ["image/webp"],
+    qualities: [75, 85, 90],
   },
 };
 

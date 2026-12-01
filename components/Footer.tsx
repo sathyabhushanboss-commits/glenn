@@ -1,42 +1,26 @@
-import Image from "next/image";
 import Link from "next/link";
-import { navLinks, serviceAreas, site, whatsappHref } from "@/lib/site";
-import { MagneticButton } from "./MagneticButton";
+import { navLinks, site, whatsappHref } from "@/lib/site";
+import { Brand } from "./Brand";
 
 export function Footer() {
   return (
-    <footer className="bg-ink px-6 pb-28 pt-20 text-paper md:px-10 md:pb-16 md:pt-28">
-      <div className="mx-auto max-w-[1600px]">
-        <div className="grid grid-cols-1 gap-14 md:grid-cols-[1.4fr_1fr_1fr]">
+    <footer className="bg-charcoal pb-24 pt-14 text-paper md:pb-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-8">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-3">
           <div>
-            <Link href="/" aria-label={`${site.name} home`} className="inline-block">
-              <Image
-                src="/logo-light.png"
-                alt={site.name}
-                width={1384}
-                height={627}
-                className="h-20 w-auto sm:h-24"
-              />
-            </Link>
-            <p className="mt-4 text-sm uppercase tracking-[0.15em] text-paper/90">
-              Residential Interiors
-            </p>
-            <p className="mt-1 text-sm uppercase tracking-[0.15em] text-brass">
-              Design • Manufacture • Install
+            <Brand tone="light" />
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-paper/70">
+              Residential interiors in Bengaluru. Design, manufacture and
+              install, since {site.since}.
             </p>
           </div>
 
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-paper/90">
-              Explore
-            </h3>
-            <ul className="mt-5 space-y-3">
+            <h3 className="text-sm font-semibold text-paper">Pages</h3>
+            <ul className="mt-4 space-y-2">
               {navLinks.map((link) => (
                 <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-sm text-paper/90 transition-colors hover:text-paper"
-                  >
+                  <Link href={link.href} className="text-sm text-paper/70 hover:text-paper">
                     {link.label}
                   </Link>
                 </li>
@@ -45,67 +29,33 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-paper/90">
-              Contact
-            </h3>
-            <p className="mt-5 text-sm text-paper/90">{site.city}, Karnataka</p>
-            <a
-              href={site.phoneHref}
-              className="mt-1 block text-sm text-paper/90 hover:text-paper"
-            >
+            <h3 className="text-sm font-semibold text-paper">Contact</h3>
+            <address className="mt-4 text-sm not-italic leading-relaxed text-paper/70">
+              {site.address.full}
+            </address>
+            <a href={site.phoneHref} className="mt-3 block text-sm text-paper/70 hover:text-paper">
               {site.phone}
             </a>
             <a
               href={whatsappHref()}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-1 block text-sm text-paper/90 hover:text-paper"
+              className="mt-1 block text-sm text-paper/70 hover:text-paper"
             >
-              WhatsApp Us
+              WhatsApp us
             </a>
-
-            <p className="mt-8 text-xs font-semibold uppercase tracking-[0.25em] text-paper/90">
-              Start a Project
-            </p>
-            <div className="mt-3">
-              <MagneticButton href="/contact" variant="outline">
-                Get a Consultation
-              </MagneticButton>
-            </div>
           </div>
         </div>
 
-        <div className="mt-20 border-t border-paper/10 pt-10">
-          <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-paper/90">
-            Interior Designers Across Bengaluru
-          </h3>
-          <p className="mt-3 max-w-3xl text-sm text-paper/90">
-            {site.name} designs, manufactures and installs home interiors, modular
-            kitchens and wardrobes across Bengaluru, including:
+        <div className="mt-12 flex flex-col gap-2 border-t border-paper/10 pt-6 text-xs text-paper/60 sm:flex-row sm:justify-between">
+          <p>
+            © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <ul className="mt-6 flex flex-wrap gap-x-2 gap-y-2 text-xs text-paper/90">
-            {serviceAreas.map((area, i) => (
-              <li key={area}>
-                {area}
-                {i < serviceAreas.length - 1 && (
-                  <span aria-hidden="true" className="ml-2 text-paper/20">
-                    /
-                  </span>
-                )}
-              </li>
-            ))}
-          </ul>
+          <p>
+            Designed, developed and maintained by{" "}
+            <span className="text-paper/80">Sathya Enterprises</span>
+          </p>
         </div>
-
-        <div className="mt-12 flex flex-col gap-4 border-t border-paper/10 pt-8 text-xs text-paper/80 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} {site.name}. All Rights Reserved.</p>
-          <p>{site.address.full}</p>
-        </div>
-
-        <p className="mt-6 text-center text-xs text-paper/90 sm:text-left">
-          Designed, developed and maintained by{" "}
-          <span className="font-semibold text-brass">Sathya Enterprises</span>
-        </p>
       </div>
     </footer>
   );

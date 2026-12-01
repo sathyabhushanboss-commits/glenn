@@ -55,3 +55,28 @@ export const serviceAreas = [
   "Banaswadi", "Ramamurthy Nagar", "Hoodi", "Varthur", "Panathur",
   "Kanakapura Road", "Talaghattapura", "Anjanapura", "Hosur Road", "Devanahalli",
 ] as const;
+
+// The same localities grouped by part of the city, so the home page can show
+// them as a short, readable list instead of one long wall of names.
+export const serviceAreaGroups = [
+  {
+    region: "South",
+    areas: ["Jayanagar", "JP Nagar", "Banashankari", "Basavanagudi", "Padmanabhanagar", "Purnapragna Layout", "Uttarahalli", "Kumaraswamy Layout", "Girinagar", "Kanakapura Road", "Talaghattapura", "Anjanapura"],
+  },
+  {
+    region: "South-East",
+    areas: ["Koramangala", "BTM Layout", "HSR Layout", "Bommanahalli", "Electronic City", "Bannerghatta Road", "Begur", "Hulimavu", "Arekere", "Sarjapur Road", "Hosur Road", "Wilson Garden"],
+  },
+  {
+    region: "West",
+    areas: ["Rajarajeshwari Nagar", "Kengeri", "Vijayanagar", "Rajajinagar", "Basaveshwaranagar", "Malleshwaram", "Sadashivanagar", "Yeshwanthpur", "Mahalakshmi Layout", "Nagarbhavi", "Chandra Layout"],
+  },
+  {
+    region: "East",
+    areas: ["Indiranagar", "Domlur", "HAL Old Airport Road", "CV Raman Nagar", "Bellandur", "Marathahalli", "Whitefield", "Brookefield", "Mahadevapura", "KR Puram", "Hoodi", "Varthur", "Panathur"],
+  },
+  {
+    region: "North & Central",
+    areas: ["Hebbal", "RT Nagar", "Sahakara Nagar", "Yelahanka", "Jakkur", "Thanisandra", "Hennur", "Kalyan Nagar", "HRBR Layout", "Banaswadi", "Ramamurthy Nagar", "Devanahalli", "Ulsoor", "Frazer Town", "Richmond Town", "MG Road", "Shanti Nagar"],
+  },
+] as const;

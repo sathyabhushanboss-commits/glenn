@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { ServicesList } from "@/components/ServicesList";
-import { TextReveal, FadeUp } from "@/components/TextReveal";
+import { SectionHeading } from "@/components/SectionHeading";
 import { buildMetadata, baseKeywords } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -13,26 +13,15 @@ export const metadata: Metadata = buildMetadata({
 
 export default function ServicesPage() {
   return (
-    <section className="relative bg-paper px-6 pb-28 pt-40 md:px-10 md:pb-36 md:pt-48">
-      <div className="mx-auto max-w-[1600px]">
-        <p className="mb-4 text-sm font-extrabold uppercase tracking-[0.25em] text-ember">
-          Services
-        </p>
-        <TextReveal
+    <section className="bg-paper py-16 md:py-20">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-8">
+        <SectionHeading
           as="h1"
-          className="max-w-3xl font-display text-4xl font-bold uppercase leading-[1.05] text-ink sm:text-6xl"
-        >
-          What we design.
-        </TextReveal>
-        <FadeUp delay={0.15} className="mt-6 max-w-xl text-lg text-ink font-medium">
-          From a single modular kitchen to a complete turnkey home, we handle{" "}
-          <span className="font-bold text-ember">
-            design, manufacturing, assembly and installation
-          </span>
-          , all in-house.
-        </FadeUp>
-
-        <div className="relative mt-16">
+          label="Services"
+          title="What we do."
+          intro="From a single modular kitchen to a complete home, we handle design, manufacturing, assembly and installation, all in-house."
+        />
+        <div className="mt-14">
           <ServicesList />
         </div>
       </div>

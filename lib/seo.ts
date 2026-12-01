@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "./site";
 
-const defaultOgImage =
-  "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1200&auto=format&fit=crop";
+const defaultOgImage = `${site.url}/images/og-image.webp`;
 
 export function buildMetadata({
   title,

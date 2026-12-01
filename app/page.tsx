@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/Hero";
-import { ExperienceSection } from "@/components/ExperienceSection";
-import { AboutPreview } from "@/components/AboutPreview";
-import { ServicesPreview } from "@/components/ServicesPreview";
-import { PortfolioPreview } from "@/components/PortfolioPreview";
-import { FullscreenShowcase } from "@/components/FullscreenShowcase";
-import { ManufacturingSection } from "@/components/ManufacturingSection";
-import { ProcessSection } from "@/components/ProcessSection";
-import { Testimonials } from "@/components/Testimonials";
-import { CTASection } from "@/components/CTASection";
-import { Marquee } from "@/components/Marquee";
+import {
+  AboutIntro,
+  ClientWords,
+  ContactStrip,
+  LavishLiving,
+  ServiceAreas,
+  ServicesOverview,
+} from "@/components/HomeSections";
 import { buildMetadata, baseKeywords } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -24,25 +22,12 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <ExperienceSection />
-      <AboutPreview />
-      <Marquee
-        items={[
-          "Residential",
-          "Turnkey",
-          "Design",
-          "Manufacture",
-          "Install",
-          "Since 2003",
-        ]}
-      />
-      <ServicesPreview />
-      <PortfolioPreview />
-      <FullscreenShowcase />
-      <ManufacturingSection />
-      <ProcessSection />
-      <Testimonials />
-      <CTASection />
+      <AboutIntro />
+      <LavishLiving />
+      <ServicesOverview />
+      <ClientWords />
+      <ServiceAreas />
+      <ContactStrip />
     </>
   );
 }

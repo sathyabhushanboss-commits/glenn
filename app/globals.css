@@ -14,14 +14,7 @@
   --breakpoint-xs: 375px;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
   *,
   *::before,
   *::after {
@@ -37,7 +30,7 @@ body {
   color: var(--color-ink);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 ::selection {
@@ -47,44 +40,6 @@ body {
 
 .font-display {
   font-family: var(--font-display);
-}
-
-/* Custom cursor: hide native cursor only when the custom one is active */
-.cursor-none-desktop {
-  cursor: none;
-}
-
-/* Thin gold hairline utility */
-.hairline-gold {
-  background: linear-gradient(
-    90deg,
-    transparent,
-    var(--color-brass) 50%,
-    transparent
-  );
-  height: 1px;
-}
-
-/* Marquee */
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: marquee 32s linear infinite;
-}
-
-@keyframes marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .marquee-track {
-    animation: none;
-  }
 }
 
 /* Utility scrollbar hide for mobile filter row */

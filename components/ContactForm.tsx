@@ -1,8 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import { motion } from "framer-motion";
-import { MagneticButton } from "./MagneticButton";
+import { Button } from "./Button";
 
 const projectTypes = [
   "Full Home Interiors",
@@ -43,9 +42,7 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
 
   if (status === "success") {
     return (
-      <motion.div
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
+      <div
         className="rounded-lg border border-brass/30 bg-warm p-8 text-center"
       >
         <p className="font-display text-xl font-semibold uppercase text-ink">
@@ -54,7 +51,7 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
         <p className="mt-3 text-ink">
           Our team will get in touch with you shortly.
         </p>
-      </motion.div>
+      </div>
     );
   }
 
@@ -132,9 +129,9 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
         </p>
       )}
 
-      <MagneticButton type="submit" variant="solid" disabled={status === "loading"}>
+      <Button type="submit" disabled={status === "loading"}>
         {status === "loading" ? "Sending..." : "Request a Consultation"}
-      </MagneticButton>
+      </Button>
     </form>
   );
 }
