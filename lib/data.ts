@@ -256,10 +256,30 @@ export const testimonials = [
 ] as const;
 
 export const stats = [
-  { value: 20, suffix: "+", label: "Years of Experience" },
-  { value: 5000, suffix: "+", label: "Projects Delivered" },
-  { value: 100, suffix: "%", label: "In-House Manufacturing" },
-  { value: 2003, suffix: "", label: "Established In" },
+  {
+    value: 20,
+    suffix: "+",
+    label: "Years of Experience",
+    detail: "Designing and building home interiors in Bengaluru since 2003.",
+  },
+  {
+    value: 5000,
+    suffix: "+",
+    label: "Projects Delivered",
+    detail: "Apartments, villas and independent homes across Bengaluru and Karnataka.",
+  },
+  {
+    value: 100,
+    suffix: "%",
+    label: "In-House Manufacturing",
+    detail: "Designed, manufactured, assembled and installed by our own team.",
+  },
+  {
+    value: 2003,
+    suffix: "",
+    label: "Established In",
+    detail: "Over two decades of trusted interiors from our Bengaluru base.",
+  },
 ] as const;
 
 // Brands whose hardware, boards and appliances we build with. Logos live in /public/images/brands.
@@ -285,4 +305,32 @@ export const processPhases = [
   { name: "Plan", steps: ["01", "02", "03", "04"] },
   { name: "Make", steps: ["05", "06"] },
   { name: "Deliver", steps: ["07", "08"] },
+] as const;
+
+// Home page FAQ. Shown on the page and sent to Google as FAQPage structured data.
+export const faqs = [
+  {
+    q: "Who are the best home interior designers in Bengaluru?",
+    a: "Glenn Interior has designed, manufactured and installed home interiors in Bengaluru since 2003, with 5000+ projects delivered. Because design, manufacturing and installation are all done by our own team, quality, finish and cost stay in one place.",
+  },
+  {
+    q: "Do you take up interior projects outside Bengaluru, across Karnataka?",
+    a: "Yes. Along with every part of Bengaluru, we take up home interior projects across Karnataka, including Mysuru, Mangaluru, Hubballi-Dharwad, Belagavi, Davanagere, Shivamogga, Tumakuru, Udupi and Hassan. Furniture is made in our Bengaluru unit and installed on site by our own team.",
+  },
+  {
+    q: "What interior design services do you offer?",
+    a: "Full home interiors, modular kitchens, living rooms and TV units, bedrooms and wardrobes, home offices, and complete turnkey projects for apartments, villas and independent homes.",
+  },
+  {
+    q: "Do you manufacture the furniture yourselves?",
+    a: "Yes. Kitchens, wardrobes and furniture are manufactured and pre-assembled in our own facility, using branded boards, laminates and hardware from brands such as Hettich, Blum, Häfele, Ebco, Centuryply and Greenply.",
+  },
+  {
+    q: "How does the interior design process work?",
+    a: "We follow eight steps: consultation, site measurement, design, material selection, manufacturing, assembly, installation and final handover. One team is responsible from start to finish.",
+  },
+  {
+    q: "How much do home interiors cost in Bengaluru?",
+    a: "Cost depends on the size of your home, the rooms included and the materials and finishes you choose. After a free consultation and site measurement, we share a detailed quote for your home.",
+  },
 ] as const;

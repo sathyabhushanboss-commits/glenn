@@ -1,22 +1,25 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/Hero";
+import { RevealOnScroll } from "@/components/RevealOnScroll";
 import {
   AboutIntro,
   BrandPartners,
   ClientWords,
   HowWeWork,
   ContactStrip,
+  Faq,
   LavishLiving,
   ServiceAreas,
   ServicesOverview,
   WhatWeOffer,
 } from "@/components/HomeSections";
-import { buildMetadata, baseKeywords } from "@/lib/seo";
+import { buildMetadata, baseKeywords, faqJsonLd } from "@/lib/seo";
+import { faqs } from "@/lib/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Glenn Interior | Residential Interior Designers in Bangalore",
+  title: "Glenn Interior | Best Home Interior Designers in Bangalore & Karnataka",
   description:
-    "Glenn Interior designs, manufactures and installs home interiors in Bengaluru. Custom design, in-house manufacturing, since 2003.",
+    "Glenn Interior: residential interior designers in Bengaluru since 2003. 5000+ homes, modular kitchens, wardrobes and turnkey interiors, made in-house, across Bengaluru and Karnataka. Free consultation.",
   path: "/",
   keywords: baseKeywords,
 });
@@ -33,7 +36,13 @@ export default function HomePage() {
       <LavishLiving />      {/* What we have done */}
       <ClientWords />
       <ServiceAreas />
+      <Faq />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(faqs)) }}
+      />
       <ContactStrip />
+      <RevealOnScroll />
     </>
   );
 }

@@ -4,9 +4,9 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { buildMetadata, baseKeywords } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Residential Interior Design Services | Glenn Interior",
+  title: "Home Interior Design Services in Bangalore & Karnataka | Glenn Interior",
   description:
-    "Residential interior design services in Bengaluru — full home interiors, modular kitchens and living rooms, bedrooms and home offices, and turnkey projects, all designed and manufactured in-house.",
+    "Home interior design services in Bengaluru and Karnataka: full home interiors, modular kitchens, living rooms, bedrooms, wardrobes, home offices and turnkey projects, designed and manufactured in-house.",
   path: "/services",
   keywords: baseKeywords,
 });

@@ -2,14 +2,15 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ContactStrip } from "@/components/HomeSections";
-import { processSteps, stats } from "@/lib/data";
+import { processSteps } from "@/lib/data";
+import { StatsGrid } from "@/components/StatsGrid";
 import { buildMetadata, baseKeywords } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About Glenn Interior | Interior Design Company in Bangalore",
+  title: "About Glenn Interior | Interior Design Company in Bangalore, Karnataka",
   description:
-    "Since 2003, Glenn Interior has designed, manufactured and installed home interiors across Bengaluru — all under one roof.",
+    "Since 2003, Glenn Interior has designed, manufactured and installed 5000+ home interiors across Bengaluru and Karnataka, all under one roof with in-house manufacturing.",
   path: "/about",
   keywords: baseKeywords,
 });
@@ -34,20 +35,9 @@ export default function AboutPage() {
               as="h1"
               label="About us"
               title="Design, manufacturing and installation under one roof."
-              intro={`Since ${site.since}, we have designed, manufactured, assembled and installed interiors for homes across Bengaluru. Every project follows a custom, quality-first and cost-effective approach, backed by our own manufacturing unit.`}
+              intro={`Since ${site.since}, we have designed, manufactured, assembled and installed interiors for homes across Bengaluru and Karnataka. Every project follows a custom, quality-first and cost-effective approach, backed by our own manufacturing unit.`}
             />
-            <dl className="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-4">
-              {stats.map((s) => (
-                <div key={s.label}>
-                  <dt className="sr-only">{s.label}</dt>
-                  <dd className="font-display text-3xl font-bold text-ink">
-                    {s.value}
-                    {s.suffix}
-                  </dd>
-                  <p className="mt-1 text-sm text-ink/70">{s.label}</p>
-                </div>
-              ))}
-            </dl>
+            <StatsGrid className="mt-10" />
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
             <Image

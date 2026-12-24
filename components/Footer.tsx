@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { navLinks, site, whatsappHref } from "@/lib/site";
+import { karnatakaCities, navLinks, site, whatsappHref } from "@/lib/site";
 import { Brand } from "./Brand";
 
 export function Footer() {
@@ -10,8 +10,8 @@ export function Footer() {
           <div>
             <Brand tone="light" />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-paper/70">
-              Residential interiors in Bengaluru. Design, manufacture and
-              install, since {site.since}.
+              Home interior designers in Bengaluru, Karnataka. Design,
+              manufacture and install, since {site.since}.
             </p>
           </div>
 
@@ -47,7 +47,12 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-paper/10 pt-6 text-xs text-paper/60 sm:flex-row sm:justify-between">
+        <p className="mt-10 text-xs leading-relaxed text-paper/50">
+          <span className="font-semibold text-paper/70">Interior designers in Bengaluru and across Karnataka: </span>
+          {karnatakaCities.join(" · ")}
+        </p>
+
+        <div className="mt-6 flex flex-col gap-2 border-t border-paper/10 pt-6 text-xs text-paper/60 sm:flex-row sm:justify-between">
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>

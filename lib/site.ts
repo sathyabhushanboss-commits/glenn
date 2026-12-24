@@ -80,3 +80,14 @@ export const serviceAreaGroups = [
     areas: ["Hebbal", "RT Nagar", "Sahakara Nagar", "Yelahanka", "Jakkur", "Thanisandra", "Hennur", "Kalyan Nagar", "HRBR Layout", "Banaswadi", "Ramamurthy Nagar", "Devanahalli", "Ulsoor", "Frazer Town", "Richmond Town", "MG Road", "Shanti Nagar"],
   },
 ] as const;
+
+// Cities and towns across Karnataka where we take up projects, for the home
+// page "Areas we serve" list, the footer and structured data (local SEO).
+export const karnatakaCities = [
+  "Mysuru", "Mangaluru", "Hubballi", "Dharwad", "Belagavi", "Davanagere",
+  "Ballari", "Kalaburagi", "Shivamogga", "Tumakuru", "Udupi", "Manipal",
+  "Hassan", "Mandya", "Chikkamagaluru", "Vijayapura", "Bidar", "Raichur",
+  "Hosapete", "Chitradurga", "Kolar", "Ramanagara", "Chikkaballapura",
+  "Hosakote", "Doddaballapura", "Nelamangala", "Anekal", "Madikeri",
+  "Karwar", "Bagalkote", "Gadag", "Haveri", "Koppal", "Chamarajanagar",
+] as const;

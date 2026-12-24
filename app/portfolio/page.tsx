@@ -4,9 +4,9 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { buildMetadata, baseKeywords } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Interior Design Portfolio | Glenn Interior Bangalore",
+  title: "Interior Design Portfolio | Home Interiors in Bangalore & Karnataka",
   description:
-    "Browse residential interior design projects by Glenn Interior — full homes, modular kitchens, living rooms, bedrooms and villas delivered by our team.",
+    "Browse home interior projects by Glenn Interior: full homes, modular kitchens, living rooms, bedrooms and villas delivered across Bengaluru and Karnataka.",
   path: "/portfolio",
   keywords: baseKeywords,
 });

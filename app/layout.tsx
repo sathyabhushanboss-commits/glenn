@@ -28,17 +28,17 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Glenn Interior | Residential Interior Designers in Bangalore",
+    default: "Glenn Interior | Home Interior Designers in Bangalore & Karnataka",
     template: `%s | ${site.name}`,
   },
   description:
-    "Glenn Interior designs, manufactures and installs home interiors in Bengaluru. In-house manufacturing, custom design, since 2003.",
+    "Glenn Interior designs, manufactures and installs home interiors across Bengaluru and Karnataka. In-house manufacturing, custom design, since 2003.",
   keywords: baseKeywords,
   authors: [{ name: site.name }],
   openGraph: {
     title: "Glenn Interior — Residential Interiors",
     description:
-      "Custom interior design, in-house manufacturing and professional installation in Bengaluru.",
+      "Custom interior design, in-house manufacturing and professional installation across Bengaluru and Karnataka.",
     url: site.url,
     siteName: site.name,
     locale: "en_IN",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Glenn Interior — Residential Interiors",
     description:
-      "Custom interior design, in-house manufacturing and professional installation in Bengaluru.",
+      "Custom interior design, in-house manufacturing and professional installation across Bengaluru and Karnataka.",
   },
 };
 
@@ -58,7 +58,7 @@ export default function RootLayout({
   const jsonLd = [localBusinessJsonLd(), organizationJsonLd(), websiteJsonLd()];
 
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <body className={`${manrope.variable} ${inter.variable} font-body`}>
         {jsonLd.map((entry, i) => (
           <script

@@ -7,9 +7,9 @@ import { buildMetadata, baseKeywords, breadcrumbJsonLd } from "@/lib/seo";
 import { site, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Contact Glenn Interior | Interior Designers in Bangalore",
+  title: "Contact Glenn Interior | Interior Designers in Bangalore & Karnataka",
   description:
-    "Get in touch with Glenn Interior for residential interior design in Bengaluru. Call, WhatsApp, or request a free consultation.",
+    "Contact Glenn Interior for home interior design in Bengaluru and across Karnataka. Call, WhatsApp or book a free consultation with our designers.",
   path: "/contact",
   keywords: baseKeywords,
 });
