@@ -60,3 +60,19 @@ select:focus-visible {
   outline: 2px solid var(--color-ember);
   outline-offset: 3px;
 }
+
+/* Brand partner marquee: the list is rendered twice, so sliding by half loops seamlessly. */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee 40s linear infinite;
+}
+.marquee {
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; flex-wrap: wrap; justify-content: center; width: auto; }
+  .marquee-track > li[aria-hidden="true"] { display: none; }
+}

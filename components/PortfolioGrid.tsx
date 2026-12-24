@@ -46,7 +46,6 @@ export function PortfolioGrid() {
               {project.category.join(" · ")}
             </p>
             <h2 className="mt-1 font-display text-lg font-bold text-ink">{project.title}</h2>
-            <p className="mt-1 text-sm text-ink/60">{project.location}</p>
             <p className="mt-2 text-sm leading-relaxed text-ink/75">{project.description}</p>
           </article>
         ))}

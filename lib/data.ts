@@ -13,7 +13,6 @@ export type PortfolioProject = {
   id: string;
   title: string;
   category: PortfolioCategory[];
-  location: string;
   image: string;
   size: "portrait" | "landscape" | "square" | "wide";
   description: string;
@@ -21,158 +20,130 @@ export type PortfolioProject = {
 
 export const portfolioProjects: PortfolioProject[] = [
   {
-    id: "contemporary-bengaluru-residence",
-    title: "Contemporary Bengaluru Residence",
+    id: "contemporary-residence",
+    title: "Contemporary Residence",
     category: ["Residential", "Living Room"],
-    location: "Jayanagar, Bengaluru",
-    image:
-      "/images/living-sunlit.webp",
+    image: "/images/living-white-luxe.webp",
     size: "wide",
     description:
-      "A full-home interior for a family of four, built around warm oak tones, quiet storage and a living room designed for slow evenings.",
+      "We delivered a grand double-height home in warm whites and stone, where every room flows into the next with calm, effortless luxury.",
   },
   {
     id: "warm-minimal-kitchen",
     title: "Warm Minimal Kitchen",
     category: ["Residential", "Kitchen"],
-    location: "Indiranagar, Bengaluru",
-    image:
-      "/images/kitchen-white-island.webp",
+    image: "/images/kitchen-white-island.webp",
     size: "portrait",
     description:
-      "An L-shaped modular kitchen in matte laminate with a breakfast island, engineered for a family that cooks together.",
+      "We crafted a sleek modular kitchen with a statement island and warm oak accents, built to be the heart of the home.",
   },
   {
     id: "modern-urban-apartment",
     title: "Modern Urban Apartment",
     category: ["Residential"],
-    location: "HSR Layout, Bengaluru",
-    image:
-      "/images/living-neutral.webp",
+    image: "/images/living-wood-panel.webp",
     size: "landscape",
     description:
-      "A 3BHK apartment reworked with an open living-dining flow, custom joinery and a restrained material palette.",
+      "We transformed an apartment into an open, light-filled residence with rich wood panelling and floor-to-ceiling glass.",
   },
   {
     id: "luxe-master-bedroom",
     title: "Luxe Master Bedroom",
     category: ["Residential", "Bedroom"],
-    location: "Whitefield, Bengaluru",
-    image:
-      "/images/bedroom-chandelier.webp",
+    image: "/images/bedroom-luxury.webp",
     size: "portrait",
     description:
-      "A master suite with an upholstered bed-back panel, cove lighting and a walk-in wardrobe finished in walnut veneer.",
+      "We created a hotel-grade master suite with a sculpted channel-tufted bed, brass lighting and layered textures.",
   },
   {
     id: "contemporary-villa",
     title: "Contemporary Villa",
     category: ["Residential"],
-    location: "Sarjapur Road, Bengaluru",
-    image:
-      "/images/living-white-luxe.webp",
+    image: "/images/living-open-plan.webp",
     size: "wide",
     description:
-      "A four-bedroom villa designed end-to-end, from the entrance foyer to the terrace, in a single cohesive material language.",
+      "We designed and delivered a complete villa where indoor living opens seamlessly onto the terrace in one cohesive material story.",
   },
   {
     id: "premium-family-residence",
     title: "Premium Family Residence",
     category: ["Residential", "Living Room"],
-    location: "Koramangala, Bengaluru",
-    image:
-      "/images/living-family.webp",
+    image: "/images/living-family.webp",
     size: "landscape",
     description:
-      "A generous living and dining layout with custom seating, a feature wall in fluted panelling and layered lighting.",
+      "We achieved a generous, welcoming family home with a floating staircase, custom seating and layered lighting throughout.",
   },
   {
     id: "minimalist-home",
     title: "Minimalist Home",
     category: ["Residential"],
-    location: "JP Nagar, Bengaluru",
-    image:
-      "/images/dining-open.webp",
+    image: "/images/dining-open.webp",
     size: "square",
     description:
-      "A pared-back 2BHK where every surface, handle and edge is carefully considered, with nothing added just to fill space.",
+      "We completed a refined, pared-back home where every surface, handle and edge has been considered and nothing is there just to fill space.",
   },
   {
-    id: "luxury-wardrobe-project",
-    title: "Luxury Wardrobe Project",
-    category: ["Residential"],
-    location: "Malleshwaram, Bengaluru",
-    image:
-      "/images/wardrobe-joinery.webp",
+    id: "luxury-suite-wardrobe",
+    title: "Luxury Suite & Wardrobe",
+    category: ["Residential", "Bedroom"],
+    image: "/images/bedroom-classic.webp",
     size: "portrait",
     description:
-      "A walk-in wardrobe with soft-close shutters, internal lighting and a dedicated vanity nook.",
+      "We delivered a classic luxury suite with a tufted bed, bespoke storage and soft-close wardrobes finished to the highest standard.",
   },
   {
     id: "modern-living-room",
-    title: "Modern Living Room",
+    title: "Grand Living Room",
     category: ["Residential", "Living Room"],
-    location: "Yelahanka, Bengaluru",
-    image:
-      "/images/living-teal-wall.webp",
+    image: "/images/living-arched-windows.webp",
     size: "landscape",
     description:
-      "A double-height living room anchored by a full-wall TV unit in fluted wood and stone-effect laminate.",
+      "We shaped a stately living room with arched windows, exposed beams and a fireplace as its centrepiece.",
   },
   {
     id: "corporate-workspace",
     title: "Corporate Workspace",
     category: ["Office"],
-    location: "Electronic City, Bengaluru",
-    image:
-      "/images/home-office-bright.webp",
+    image: "/images/home-office-bright.webp",
     size: "wide",
     description:
-      "A 12,000 sq. ft. corporate floor combining collaborative zones, quiet cabins and a staff cafeteria.",
+      "We built a premium workspace with panoramic glazing, clean lines and calm, focused zones for the whole team.",
   },
   {
     id: "contemporary-duplex",
     title: "Contemporary Duplex",
     category: ["Residential"],
-    location: "Hebbal, Bengaluru",
-    image:
-      "/images/living-open-plan.webp",
+    image: "/images/living-teal.webp",
     size: "wide",
     description:
-      "A duplex interior linking two floors with a shared material language and a statement staircase.",
+      "We linked two floors into one striking duplex, with soaring ceilings, a bold feature wall and a shared material language.",
   },
   {
-    id: "modern-kids-room",
-    title: "Modern Kids' Room",
+    id: "elegant-guest-bedroom",
+    title: "Elegant Guest Bedroom",
     category: ["Residential", "Bedroom"],
-    location: "Bellandur, Bengaluru",
-    image:
-      "/images/bedroom-blue.webp",
+    image: "/images/bedroom-chandelier.webp",
     size: "portrait",
     description:
-      "A room built to grow with your child, with a study zone, loft storage and a bed with hidden drawers.",
+      "We created a serene guest suite with a crystal chandelier, upholstered bench and quietly luxurious finishes.",
   },
   {
     id: "luxury-kitchen",
     title: "Luxury Kitchen",
     category: ["Residential", "Kitchen"],
-    location: "Rajajinagar, Bengaluru",
-    image:
-      "/images/kitchen-dark-l-shape.webp",
+    image: "/images/kitchen-classic-white.webp",
     size: "landscape",
     description:
-      "A parallel kitchen with an island, quartz worktops and integrated appliances finished in a single continuous run.",
+      "We delivered a chef-worthy kitchen with marble waterfall worktops, a professional range and handcrafted shaker cabinetry.",
   },
   {
     id: "complete-home-transformation",
     title: "Complete Home Transformation",
     category: ["Residential"],
-    location: "Basavanagudi, Bengaluru",
-    image:
-      "/images/living-arched-windows.webp",
+    image: "/images/dining-green.webp",
     size: "square",
     description:
-      "A full renovation of a 20-year-old apartment: new layout, new services and new interiors at the same address.",
+      "We achieved a complete transformation: a new layout, new services and elegant new interiors, from the dining room through to every bedroom.",
   },
 ];
 
@@ -289,4 +260,29 @@ export const stats = [
   { value: 5000, suffix: "+", label: "Projects Delivered" },
   { value: 100, suffix: "%", label: "In-House Manufacturing" },
   { value: 2003, suffix: "", label: "Established In" },
+] as const;
+
+// Brands whose hardware, boards and appliances we build with. Logos live in /public/images/brands.
+export const brandPartners = [
+  { name: "Ebco", file: "ebco", w: 176, h: 78 },
+  { name: "Hettich", file: "hettich", w: 194, h: 111 },
+  { name: "Blum", file: "blum", w: 195, h: 78 },
+  { name: "Häfele", file: "hafele", w: 230, h: 46 },
+  { name: "Centuryply", file: "centuryply", w: 218, h: 96 },
+  { name: "Greenply", file: "greenply", w: 192, h: 112 },
+  { name: "Elica", file: "elica", w: 201, h: 72 },
+  { name: "Faber", file: "faber", w: 239, h: 59 },
+  { name: "Hindware", file: "hindware", w: 195, h: 52 },
+  { name: "Merino", file: "merino", w: 205, h: 39 },
+  { name: "Greenlam", file: "greenlam", w: 249, h: 73 },
+  { name: "Airolam", file: "airolam", w: 231, h: 46 },
+  { name: "Aristo", file: "aristo", w: 247, h: 52 },
+  { name: "Gyproc Saint-Gobain", file: "gyproc", w: 286, h: 93 },
+] as const;
+
+// The 8 process steps grouped into three phases for the home page.
+export const processPhases = [
+  { name: "Plan", steps: ["01", "02", "03", "04"] },
+  { name: "Make", steps: ["05", "06"] },
+  { name: "Deliver", steps: ["07", "08"] },
 ] as const;
